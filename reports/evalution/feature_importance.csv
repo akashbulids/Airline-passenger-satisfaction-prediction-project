@@ -1,28 +1,28 @@
 ,0
-num__Online Boarding,0.1635625971373074
-num__In-flight Wifi Service,0.1395456296619246
-categorical__Class_Business,0.0823687601493304
-categorical__Type of Travel_Personal,0.06542664817436952
-categorical__Type of Travel_Business,0.05367388106843576
-num__In-flight Entertainment,0.05248735790029674
-num__Seat Comfort,0.04732466947249875
-categorical__Class_Economy,0.037139009257675104
-num__Ease of Online Booking,0.036863275591178045
-num__Leg Room Service,0.032584018307610804
-categorical__Customer Type_First-time,0.028649077625557014
-categorical__Customer Type_Returning,0.027645016447975974
-num__On-board Service,0.027326585816545467
-num__Flight Distance,0.025645398509954606
-num__Age,0.02554716520271214
-num__Cleanliness,0.024611291394930256
-num__Check-in Service,0.023440804745301098
-num__Baggage Handling,0.0233694268496359
-num__In-flight Service,0.02306599522739076
-num__Departure and Arrival Time Convenience,0.013173757670694258
-num__Gate Location,0.012748693698723562
-num__Arrival Delay,0.009900996879800197
-num__Food and Drink,0.009133902174640583
-num__Departure Delay,0.008574859391895333
-categorical__Gender_Female,0.0022735303634955303
-categorical__Gender_Male,0.0020763765786889496
-categorical__Class_Economy Plus,0.0018412747014312904
+num__Online Boarding,0.16530328994052584
+num__In-flight Wifi Service,0.13670698906546513
+categorical__Type of Travel_Personal,0.07286202075459453
+categorical__Class_Business,0.07188351617490774
+num__In-flight Entertainment,0.05466844145638628
+categorical__Type of Travel_Business,0.048399234769973966
+num__Seat Comfort,0.04470332200438347
+num__Ease of Online Booking,0.03671948149619376
+categorical__Class_Economy,0.034189926577945756
+num__Leg Room Service,0.0319637566489541
+num__Flight Distance,0.028774396407808687
+categorical__Customer Type_First-time,0.02855587844972875
+num__Age,0.02834108244637712
+num__On-board Service,0.027507042879108913
+num__Baggage Handling,0.025536946710333824
+num__Check-in Service,0.025016471147659397
+num__Cleanliness,0.024738654739544112
+categorical__Customer Type_Returning,0.023780776567874952
+num__In-flight Service,0.02357169686317804
+num__Gate Location,0.01371481945518979
+num__Departure and Arrival Time Convenience,0.013286728254585926
+num__Arrival Delay,0.01155903687869934
+num__Departure Delay,0.01027510990439886
+num__Food and Drink,0.010041793639167716
+categorical__Gender_Female,0.0028598202666575813
+categorical__Gender_Male,0.0027917072217241196
+categorical__Class_Economy Plus,0.002248059278632392
