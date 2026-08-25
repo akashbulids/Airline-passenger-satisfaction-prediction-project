@@ -140,9 +140,6 @@ Combines:
 Random Forest
 for prediction performance.
 __________________________________________________________________________________________________
-🔍 Hyperparameter Tuning
-RandomizedSearchCV
-__________________________________________________________________________________________________
 📈 Model Evaluation
 Evaluation metrics include:
 
