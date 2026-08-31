@@ -1,168 +1,267 @@
-                 🚀Airline Passanger Satisfaction Prediction
 
- An Build The End to End Machine Learning classfication the pradict the Airline Passanger Satisfaction  on based on  Passanger information fight detials and customer feedback and customer rating.
+## 🚀 Airline Passenger Satisfaction Prediction
 
- The project Main goal is First Understand The customer information then pradict the customer Satisfaction 
-___________________________________________________________________________________________________
- 🎯 Objective
+Machine Learning project to predict **airline passenger satisfaction** based on passenger information, flight details, and customer service ratings.
 
- The Objective of the Project:
+---
 
- 1. Analysis the customer data.
- 2. preform the data cleaning and preprocessing.
- 3. Explore the dataset features affect the target varible
- 4. Detect The Outlier 
- 5. Build and Compare The Mutiple  Machine Learning  Classfication Model
- 6. Tune The best-Performing Model
- 7. Create The preprocessing Pipline
- 8. Evaluate Matrix The Model using the classfication
- 9. Save the best model 
-___________________________________________________________________________________________________
- 
- 📊 Statistical Hypothesis Testing
+## 🎯 Objective
 
- 🧪 T-Test
+* Analyze passenger data
+* Clean and preprocess the data
+* Perform EDA
+* Detect outliers
+* Perform hypothesis testing
+* Train multiple ML models
+* Compare model performance
+* Tune the best model
+* Save the model and preprocessing pipeline
+* Deploy using Streamlit
 
- A t-test was used to compare the means of catagorical variables between two groups.
+---
 
-🎯 Purpose
+## 📊 Dataset
 
-T-test helps us understand whether a feature has a significant difference between two groups.
-________________________________________________________________________________________________
+The dataset was obtained from **Kaggle**.
 
-📊 Dataset
+**Features:**
 
-The dataset was obtained from Kaggle.
+* ID
+* Gender
+* Age
+* Customer Type
+* Type of Travel
+* Class
+* Flight Distance
+* Departure Delay
+* Arrival Delay
+* Service Ratings
+* Satisfaction
 
-The dataset contains information about airline passengers, including:
+**Target:** `Satisfaction`
 
-1. ID
-2. Gender
-3. Age
-4. Customer Type
-5. Type of Travel
-6. Class
-7. Flight Distance
-8. Departure Delay
-9.  Arrival Delay
-10. Departure and Arrival Time Convenience
-11. Ease of Online Booking
-12. Check-in Service
-13. Online Boarding
-14. Gate Location
-15. On-board Service
-16. Seat Comfort
-17. Leg Room Service
-18. Cleanliness
-19. Food and Drink
-20. In-flight Service
-21. In-flight Wifi Service
-22. In-flight Entertainment
-23. Baggage Handling
-24. Satisfaction
-___________________________________________________________________________________________________
-🧠 Machine Learning Workflow
+* Satisfied
+* Neutral or Dissatisfied
 
+---
+
+## 🔄 Machine Learning Workflow
+
+```text
 Raw Data
    ↓
 Data Cleaning
    ↓
-Outlier Treatment
+EDA
    ↓
-Encoding + Scaling
+Outlier Detection
    ↓
-Ensemble Model Training
+Preprocessing
    ↓
-Model Evaluation
+Model Training
    ↓
-Streamlit Dashboard
-___________________________________________________________________________________________________
-📂 Project Structure
+Model Comparison
+   ↓
+Hyperparameter Tuning
+   ↓
+Evaluation
+   ↓
+Save Model
+   ↓
+Streamlit
+```
 
-Airline Passanger Satisfaction Prediction/
+---
+
+## 🧹 Data Preprocessing
+
+* Remove duplicates
+* Handle missing values
+* Detect outliers
+* Encode categorical features
+* Scale numerical features
+* Create preprocessing pipeline
+
+---
+
+## 📊 Exploratory Data Analysis
+
+Performed analysis on:
+
+* Passenger demographics
+* Flight details
+* Flight delays
+* Customer ratings
+* Passenger satisfaction
+
+**Libraries:**
+
+* Pandas
+* Matplotlib
+* Seaborn
+
+---
+
+## 🧪 Statistical Hypothesis Testing
+
+### T-Test
+
+A t-test was used to compare numerical feature means between:
+
+* Satisfied passengers
+* Neutral/Dissatisfied passengers
+
+---
+
+## 🤖 Models Used
+
+* Logistic Regression
+* KNN
+* Decision Tree
+* Random Forest
+* SVM
+* AdaBoost
+* Gradient Boosting
+
+---
+
+## 🏆 Final Model
+
+**Random Forest Classifier**
+
+Tuned parameters:
+
+```text
+n_estimators = 200
+max_depth = 10
+min_samples_leaf = 2
+min_samples_split = 5
+class_weight = "balanced"
+random_state = 42
+```
+
+---
+
+## 📈 Model Evaluation
+
+Metrics used:
+
+* Accuracy
+* Precision
+* Recall
+* F1 Score
+* ROC-AUC
+* Confusion Matrix
+
+**Results:**
+
+* Accuracy: **95%**
+* ROC-AUC: **0.961**
+* Neutral/Dissatisfied F1: **0.95**
+* Satisfied F1: **0.94**
+
+---
+
+## 💾 Model Saving
+
+The model and preprocessing pipeline were saved using **Joblib**.
+
+```text
+models/
+├── rf_model.pkl
+└── preprocessor.pkl
+```
+
+---
+
+## 🌐 Streamlit Deployment
+
+The trained model was deployed using **Streamlit**.
+
+```text
+User Input
+    ↓
+Preprocessor
+    ↓
+Random Forest Model
+    ↓
+Prediction
+    ↓
+Passenger Satisfaction
+```
+
+---
+
+## 📁 Project Structure
+
+```text
+Airline-Passenger-Satisfaction-Prediction/
 │
 ├── README.md
+├── requirements.txt
 │
 ├── data/
 │   ├── airline_passenger_satisfaction.csv
-│   │   └── clean_data.csv
+│   └── clean_data.csv
 │
 ├── notebooks/
 │   ├── 01_eda.ipynb
-│   |── 03_data_preprocessing.ipynb
-│   ├── 04_model_training.ipynb
-│   
+│   ├── 03_data_preprocessing.ipynb
+│   └── 04_model_training.ipynb
 │
 ├── app/
-│   ├── app.py
-│ 
-│
-├── reports/
-│   ├── evalution
-│   └── eda
+│   └── app.py
 │
 ├── models/
 │   ├── rf_model.pkl
 │   └── preprocessor.pkl
 │
-└── requirements.txt
-__________________________________________________________________________________________________
+└── reports/
+    ├── eda/
+    └── evaluation/
+```
 
+---
 
-⚙️ Data Preprocessing Pipeline
+## 🛠️ Tech Stack
 
-✅ duplicate removal 
-✅  missing value imputation 
-✅ Detect outlier
-✅  categorical encoding  
-✅ pipeline serialization
+* Python
+* Pandas
+* NumPy
+* Scikit-learn
+* Matplotlib
+* Seaborn
+* XGBoost
+* Streamlit
+* Joblib
 
+---
 
-__________________________________________________________________________________________________
-🤖 Models Used
+## 💼 Business Use
 
-Classification Models
+This project can help airlines:
 
-Logistic Regression
-K-Nearest Neighbors (KNN)
-Decision Tree Classifier
-Random Forest Classifier
-Support Vector Machine (SVM)
-AdaBoost Classifier
-Gradient Boosting Classifier
-__________________________________________________________________________________________________
-Final Model
+* Identify dissatisfied passengers
+* Understand customer needs
+* Improve services
+* Improve passenger experience
+* Make data-driven decisions
 
-Soft Voting Ensemble
+---
 
-Combines:
+## 🔮 Future Improvements
 
-Random Forest
-for prediction performance.
-__________________________________________________________________________________________________
-📈 Model Evaluation
-Evaluation metrics include:
+* SHAP Explainability
+* Feature Importance
+* XGBoost Optimization
 
-Accuracy
-Precision
-Recall
-F1 Score
-ROC-AUC
-Confusion Matrix
-__________________________________________________________________________________________________
-📦 Tech Stack
-Languages & Libraries
-Python
-Pandas
-NumPy
-Scikit-learn
-XGBoost
-Matplotlib
-Seaborn
-Streamlit
-Joblib
-__________________________________________________________________________________________________
-GitHub
-https://github.com/akashbulids/Used-Car-Price-Estimation/upload/main
+* Real-Time API
+* Cloud Deployment
 
+---
 
+## 👨‍💻 Author
+
+**Akash**
+
+Data Science & Machine Learning Enthusiast
